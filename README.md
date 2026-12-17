@@ -19,3 +19,5 @@ A group academic digital forensics case-study report prepared for **CSCI 4332 �
 * **Group:** Group Byte
 * **Team Members:** Muhammad Izzmir Danish Bin Zulkifli, Muhammad Ridhwan Irfan Bin Nur Rashid, Muhammad Afnan Hariz Bin Abdul Kahar, Muhammad Uzair Bin Mohammad Zakir
 * **Lecturer:** Asst. Prof. Dr. Andi Fitriah Binti Abdul Kadir
+
+* 🎬 **[CSCI 4332 Digital Evidence Forensics — "The Framed Hacker" (Video Walkthrough)](http://www.youtube.com/watch?v=4oojsAsBtlw)** *(Group Byte, IIUM)* — Produced the case-study presentation video (with help from Uzair) illustrating the forensic timeline, logs, network traces, and digital evidence findings.
